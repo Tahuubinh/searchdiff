@@ -25,3 +25,14 @@ figure
 figure/
 random_notes.txt
 submissions/
+
+# Symbolic reasoning artifacts
+Symbolic_Reasoning_Tasks/checkpoints/
+Symbolic_Reasoning_Tasks/cache/
+Symbolic_Reasoning_Tasks/data/
+Symbolic_Reasoning_Tasks/outputs/
+Symbolic_Reasoning_Tasks/output/
+Symbolic_Reasoning_Tasks/train_logs_and_models/
+Symbolic_Reasoning_Tasks/wandb/
+Symbolic_Reasoning_Tasks/slurm-*.out
+Symbolic_Reasoning_Tasks/slurm-*.err
