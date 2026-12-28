@@ -89,6 +89,18 @@ outputs/
             └── best.ckpt
 ```
 
+## Symbolic Reasoning
+
+The `Symbolic_Reasoning_Tasks/` module provides SearchDiff training and
+inference for Sudoku and Boolean satisfiability (3SAT). It includes
+task-specific parsers and constraint scorers, reproducible Slurm launchers, and
+a publicly available Sudoku checkpoint hosted at
+[`michael777/searchdiff-sudoku`](https://huggingface.co/michael777/searchdiff-sudoku).
+
+See the [symbolic reasoning README](Symbolic_Reasoning_Tasks/README.md) for
+installation, data preparation, checkpoint download, training, inference, and
+attribution to the upstream symbolic diffusion implementation.
+
 ## How to Run
 
 SearchDiff uses `inference_search.py` for constrained generation across all supported domains. The general command is:
@@ -188,4 +200,3 @@ SearchDiff is built upon the UDLM codebase released in [Discrete Diffusion Guida
 ## License
 
 The code in this repository is released under the [Apache License 2.0](LICENSE). Third-party datasets remain subject to the licenses and terms of their original sources. The pretrained checkpoints are distributed separately and may also be subject to the terms associated with the upstream code and training datasets. Users are responsible for verifying that their use complies with all applicable terms.
-
